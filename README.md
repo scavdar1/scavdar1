@@ -14,6 +14,7 @@ IT audit & internal controls · identity and access management · information se
 
 | Project | What it is | Stack |
 |---|---|---|
+| [itgc-audit-toolkit](https://github.com/scavdar1/itgc-audit-toolkit) | Automated SAP user access review (ITGC): segregation-of-duties conflicts, leavers, dormant and privileged accounts; audit report mapped to ISO 27001 | Python, pandas |
 | [bap-ai-assistant](https://github.com/scavdar1/bap-ai-assistant) | Q&A assistant that answers questions from Boğaziçi University's BAP handbook | Python, Flask, Gemini API |
 | [backend-logic-oop-simulation](https://github.com/scavdar1/backend-logic-oop-simulation) | Simulation logic excerpt from *Doğa Kahramanı*, an educational game about nature | C#, OOP |
 | [enterprise-database-design-optimization](https://github.com/scavdar1/enterprise-database-design-optimization) | Database schema for a multilingual learning management system | PostgreSQL |
