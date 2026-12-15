@@ -1,6 +1,6 @@
 # Hi, I'm Şeyma
 
-Final-year **Computer Education & Instructional Technology** student at **Boğaziçi University** (Istanbul, graduating 2027). I work at the intersection of corporate IT and education, and I'm building a career in **IT governance, risk & audit**.
+Final-year **Computer Education & Educational Technology** student at **Boğaziçi University** (Istanbul, graduating 2027). I work at the intersection of corporate IT and education, and I'm building a career in **IT governance, risk & audit**.
 
 - IT Infrastructure & Support Intern @ **Boehringer Ingelheim** (2026 – present)
 - IT Service Desk Intern @ **KPMG Turkey** (2026)
